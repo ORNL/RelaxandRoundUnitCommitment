@@ -1,0 +1,18 @@
+Status `~/Desktop/RRUC/transmission/Project.toml`
+  [c7e460c6] ArgParse v1.2.0
+  [336ed68f] CSV v0.10.16
+  [a93c6f00] DataFrames v1.8.2
+  [86223c79] Graphs v1.14.0
+⌃ [34c5aeac] HSL v0.5.5
+  [0979c8fe] JACC v1.3.1
+  [4076af6c] JuMP v1.31.1
+  [2621e9c9] MadNLP v0.10.1
+  [7fb6135f] MadNLPHSL v0.7.3
+  [4d4711f2] MatrixMarket v0.5.2
+  [10745b16] Statistics v1.11.1
+  [ddb6d928] YAML v0.4.16
+  [017b0a0e] HSL_jll v2025.7.21+0 `~/HSL_jll.jl.v2025.7.21/HSL_jll.jl.v2025.7.21`
+  [b77e0a4c] InteractiveUtils v1.11.0
+  [44cfe95a] Pkg v1.12.1
+  [2f01184e] SparseArrays v1.12.0
+Info Packages marked with ⌃ have new versions available and may be upgradable.

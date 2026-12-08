@@ -1,0 +1,28 @@
+Julia Version 1.12.6
+Commit 15346901f00 (2026-04-09 19:20 UTC)
+Build Info:
+  Official https://julialang.org release
+Platform Info:
+  OS: macOS (arm64-apple-darwin24.0.0)
+  uname: Darwin 25.5.0 Darwin Kernel Version 25.5.0: Tue Jun  9 22:28:17 PDT 2026; root:xnu-12377.121.10~1/RELEASE_ARM64_T8142 arm64 arm
+  CPU: Apple M5: 
+                 speed         user         nice          sys         idle          irq
+       #1-10  2400 MHz        287 s          0 s        135 s       1763 s          0 s  
+  Memory: 24.0 GB (5141.984375 MB free)
+  Uptime: 215.0 sec
+  Load Avg:  6.62890625  6.9345703125  3.2529296875
+  WORD_SIZE: 64
+  LLVM: libLLVM-18.1.7 (ORCJIT, apple-m1)
+  GC: Built with stock GC
+Threads: 1 default, 1 interactive, 1 GC (on 4 virtual cores)
+Environment:
+  HOME = /Users/brody
+  PATH = /Users/brody/Desktop/RRUC/.venv/bin:/Users/brody/.juliaup/bin:/Users/brody/.elan/bin:/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/pkg/env/global/bin:/Library/TeX/texbin:/Users/brody/.juliaup/bin:/Users/brody/.elan/bin:/Users/brody/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/scripts/noConfigScripts
+  XPC_FLAGS = 0x0
+  HOMEBREW_PREFIX = /opt/homebrew
+  HOMEBREW_CELLAR = /opt/homebrew/Cellar
+  HOMEBREW_REPOSITORY = /opt/homebrew
+  FPATH = /opt/homebrew/share/zsh/site-functions:/opt/homebrew/share/zsh/site-functions:/usr/local/share/zsh/site-functions:/usr/share/zsh/site-functions:/usr/share/zsh/5.9/functions
+  INFOPATH = /opt/homebrew/share/info:/opt/homebrew/share/info:
+  BUNDLED_DEBUGPY_PATH = /Users/brody/.vscode/extensions/ms-python.debugpy-2026.6.0-darwin-arm64/bundled/libs/debugpy
+  TERM = xterm-256color
