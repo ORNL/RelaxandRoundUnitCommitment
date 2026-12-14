@@ -1,0 +1,34 @@
+# Input files
+gen-file: gen.csv
+bus-file: bus.csv
+G-file: G.mtx
+B-file: B.mtx
+S_max-file: S_max.mtx
+ratios-file: test_cases/demand_curve/ratios.txt
+
+# Model
+mins-per-period: 15
+
+# Solver
+linear-solver: MA97
+barrier: QFU
+opflow-tol: 1e-3
+rounding-tol: 1e-3
+opflow-max-iter: 100000
+
+# Set by runner.py
+model: timeCoupled
+output-file: TSD_ED/test_noStart/zonalDemand/seed_42/lag_60/scenario_100/384/C_EMPTY/TC_ED.csv
+dir: test_cases/scenarios/100/
+batt-file: battCases/ZonalLoadFollow_100.csv
+num-periods: 384
+charge-case: C_EMPTY
+zonal-demand: true
+cuc-tol: 0.001
+max-wall-time: 36000
+cuc-max-iter: 500
+lookahead-periods: 192
+print-level: INFO
+seed: 42
+sigma: 0.05
+max-lag-mins: 60

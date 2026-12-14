@@ -1,0 +1,36 @@
+# Input files
+gen-file: gen.csv
+bus-file: bus.csv
+G-file: G.mtx
+B-file: B.mtx
+S_max-file: S_max.mtx
+ratios-file: test_cases/demand_curve/ratios.txt
+
+# Model
+mins-per-period: 15
+gamma: 1
+high-basekv: 345
+overload-fraction: 0.05
+underload-fraction: 0.02
+
+# Solver
+linear-solver: MA97
+barrier: QFU
+print-level: WARN
+cuc-tol: 1e-3
+opflow-tol: 1e-3
+rounding-tol: 1e-3
+cuc-max-iter: 100000
+opflow-max-iter: 100000
+
+# Set by runner.py
+dir: test_cases/scenarios/100/
+batt-file: battCases/ZonalLoadFollow_100.csv
+charge-case: C_FULL
+num-periods: 384
+lookahead-periods: 192
+max-wall-time: 3000
+output-file: TSD_UC/testRun/sysDemand/scenario_100/384/C_FULL/TSD_UC.csv
+seed: null
+sigma: 0.05
+max-lag-mins: 60
